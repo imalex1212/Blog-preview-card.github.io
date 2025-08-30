@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+  <link href="style.css" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Frontend Mentor | Blog preview card</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+
+
+
+
+
+
+
+
+  <main class="min-h-screen grid place-items-center bg-yellow-400">
+    <section
+      class="bg-white shadow-2xl drop-shadow-[8px_8px_0_rgba(0,0,0,0.8)] border-black border-2 rounded-2xl p-[24px] max-w-sm ">
+      <div class="space-y-[24px]">
+        <!-- Blog Image -->
+        <img src="/assets/images/illustration-article.svg" alt="" class="rounded-lg">
+        <!-- Content -->
+        <div class="space-y-[12px] ">
+          <!-- Category -->
+          <div class="flex items-center justify-center w-max px-[12px] py-[4px] bg-yellow-500/80 rounded-md ">
+            <p class="text-sm font-bold text-black">Learning</p>
+          </div>
+          <!-- Public date -->
+          <div class="text-normal">Published 21 Dec 2023</div>
+          <!-- Title -->
+          <h2 class="text-2xl font-bold font-bold hover:text-yellow-500 cursor-pointer">HTML & CSS foundations</h2>
+          <!-- Description -->
+          <p class="text-gray-500 leading-relaxed">
+            These languages are the backbone of every website, defining structure, content, and presentation.
+          </p>
+        </div>
+        <!-- Author -->
+        <div class="flex items-center gap-[12px]">
+          <img src="/assets/images/image-avatar.webp" alt="" class="w-[32px] h-[32px]">
+          <span class="font-black">Greg Hooper</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- <div class="attribution font-bold">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+</body>
+
+</html>
